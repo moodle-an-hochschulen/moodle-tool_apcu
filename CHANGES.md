@@ -4,6 +4,10 @@ moodle-tool_apcu
 Changes
 -------
 
+### Unreleased
+
+* 2026-12-31 - Align README.md and SECURITY.md with our organization's revised documentation standards.
+
 ### v5.1-r2
 
 * 2026-11-02 - Bugfix: Keep the sticky header row of the user cache list below the fixed navbar and move the host status diagrams below the other host status information if the main region is too narrow.
